@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Saca un encargo creativo y empieza un fanzine con una idea pequeña.">
+    <title>Fanzine de bolsillo — saca un encargo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#inicio" aria-label="Fanzine de bolsillo, inicio">Fanzine de bolsillo</a>
+      <a class="nav-link" href="#encargo">Saca un encargo</a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <h1 id="hero-title">Haz un fanzine. Hoy.</h1>
+          <p>Un encargo breve para convertir una idea pequeña en papel.</p>
+          <a class="button button--primary" href="#encargo">Sacar un encargo</a>
+        </div>
+        <div class="hero__sheet" aria-label="Ejemplo de un encargo creativo">
+          <span class="hero__label" id="hero-kind">Lugar inventado</span>
+          <p class="hero__prompt">El departamento de objetos perdidos del futuro</p>
+          <div class="hero__rule"></div>
+          <p class="hero__instruction">Describe qué se pierde, quién lo busca y qué aparece en su lugar.</p>
+          <span class="hero__folio">Una idea, tres cortes</span>
+        </div>
+      </section>
+
+      <section class="generator" id="encargo" aria-labelledby="generator-title">
+        <div class="generator__head">
+          <h2 id="generator-title">Saca una hoja del mazo.</h2>
+          <p>Elige una puerta de entrada y recibe tres piezas para empezar.</p>
+        </div>
+        <div class="generator__controls" role="group" aria-label="Elige una fuente de inspiración">
+          <button type="button" class="filter filter--active" data-filter="cualquiera" aria-pressed="true">Cualquiera</button>
+          <button type="button" class="filter" data-filter="objeto" aria-pressed="false">Un objeto</button>
+          <button type="button" class="filter" data-filter="lugar" aria-pressed="false">Un lugar</button>
+          <button type="button" class="filter" data-filter="regla" aria-pressed="false">Una regla rara</button>
+        </div>
+        <article class="commission" aria-live="polite" aria-atomic="true">
+          <div class="commission__title">
+            <p class="commission__kind" id="prompt-kind">Lugar inventado</p>
+            <h3 id="prompt-title">El departamento de objetos perdidos del futuro</h3>
+            <p id="prompt-opening">Un sitio donde terminan las cosas que todavía no se han inventado.</p>
+          </div>
+          <ol class="cuts" id="prompt-cuts">
+            <li><span>Primera hoja</span><p>Haz el anuncio de búsqueda de un objeto imposible.</p></li>
+            <li><span>En medio</span><p>Cuenta quién lo encontró y por qué no quiere devolverlo.</p></li>
+            <li><span>Al final</span><p>Escribe una nota para quien lo pierda mañana.</p></li>
+          </ol>
+          <div class="commission__foot">
+            <p>Deja a mano: <strong id="prompt-tools">Papel y algo para escribir</strong></p>
+            <button type="button" class="button button--secondary" data-new-brief>Otra hoja</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="method" aria-labelledby="method-title">
+        <h2 id="method-title">No hace falta tenerlo claro.</h2>
+        <ol class="method__list">
+          <li><span>Empieza</span><p>Usa una frase. Táchala si estorba.</p></li>
+          <li><span>Recorta</span><p>Quédate con las partes que te hacen seguir.</p></li>
+          <li><span>Compártelo</span><p>Pásalo de mano en mano, o guárdalo para ti.</p></li>
+        </ol>
+      </section>
+
+      <section class="close" aria-labelledby="close-title">
+        <div>
+          <h2 id="close-title">Lo pequeño también se imprime.</h2>
+          <p>Una observación, una pregunta, una página que no pide permiso.</p>
+        </div>
+        <a class="button button--light" href="#encargo">Saca otra idea</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="wordmark" href="#inicio">Fanzine de bolsillo</a>
+      <p>Hecho para empezar antes de estar listo.</p>
+    </footer>
+    <p class="sr-only" id="announcement" role="status" aria-live="polite"></p>
+  </body>
+</html>

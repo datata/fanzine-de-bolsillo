@@ -1,0 +1,13 @@
+{
+  "scanned": "2026-12-03",
+  "findings": {
+    "project": "empty directory",
+    "fonts": "none",
+    "palette": "none",
+    "motion": "none",
+    "spacing": "none",
+    "framework": "static HTML, CSS and JavaScript"
+  },
+  "preserve": [],
+  "introduce": ["Paste-up theme", "Marquee Hero shape", "interactive brief generator", "responsive layout"]
+}

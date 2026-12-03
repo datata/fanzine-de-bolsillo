@@ -1,0 +1,25 @@
+[
+  {
+    "entry": "2026-12-03",
+    "shape": "Marquee Hero",
+    "theme": "Paste-up",
+    "axes": {
+      "heading": "left-margin",
+      "body": "asymmetric split",
+      "divider": "thick rule and paper change",
+      "button": "solid primary",
+      "image": "none",
+      "reveal": "none"
+    },
+    "hero": "poster-scale statement beside a lifted copy sheet",
+    "nav": "wordmark and single text action",
+    "footer": "plain wordmark and closing line",
+    "imagery": "none; one generated writing brief carries the hero",
+    "photos": [],
+    "fingerprint": "Left-margin|Asymmetric spans|Bleed-colour block|Solid|None|None",
+    "sections": ["hero", "brief generator", "three-step method", "closing statement", "footer"],
+    "signature": "A random three-cut writing commission for a pocket fanzine",
+    "waived": ["Node unavailable; automated sloplint and render review could not run"],
+    "prompt": "Create another repository with another idea and design; surprise me."
+  }
+]
